@@ -537,6 +537,185 @@
     ]
   },
   {
+    "gameweek": 12,
+    "overview": "<p><b>We have a new leader at the top</b> - and the title race is turning into a proper three-way scrap! <b>DuncanDisorder</b> takes over first place with 786 points after a strong 62-point week, moving up from 2nd. <b>MattyCashInTheAttic</b> also climbs a place into 2nd after an excellent 69 points, while <b>Mcginning to believe</b> slips from 1st to 3rd despite adding 42. The gap between the top three is now just <b>16 points</b>, with only six separating second and third. <b>Gayfield of Dreams</b> had the best score among the chasing pack with 67, moving up 2 places to 4th, pushing <b>Krusty's Blue Moon</b> down one place to 5th. Further down, <b>Mcginniesta</b> moved up one place to 17th, swapping positions with <b>Kinder Mbeumo</b>. At the bottom, <b>79th time lucky</b> and <b>Kp nuts</b> remain 21st and 22nd respectively. The big question now: can <b>Mcginning to believe</b> reclaim top spot, or have <b>DuncanDisorder</b> and <b>MattyCashInTheAttic</b> timed their charge perfectly?</p><p>GW12 delivered plenty of goals and some eye-catching results, with <b>33 goals across the ten matches</b>. The biggest headline was Brentford's emphatic <b>4-0 win at Manchester United</b>, with Callum Wilson scoring twice. Leeds also enjoyed a superb 3-0 victory over Coventry, with Sean Longstaff bagging a brace and collecting a huge <b>19 FPL points</b>. Nottingham Forest edged Chelsea 3-2, while Arsenal and Manchester City played out an entertaining 2-2 draw. Spurs beat Sunderland 2-0, with James Maddison scoring twice, and Liverpool were held to a 1-1 draw by Everton in the Merseyside derby. Hull grabbed a dramatic 3-2 win at Crystal Palace, while Newcastle, Bournemouth and Aston Villa all picked up points on the road. With Longstaff, Maddison and Brentford's defenders among the big FPL performers, there were some serious opportunities for managers to make up ground this week!</p>",
+    "totw": [
+      {
+        "team": "MattyCashInTheAttic",
+        "manager": "Dave Perry"
+      }
+    ],
+    "sacked": [
+      {
+        "team": "Try Hard FC",
+        "manager": "Matthew Ashley"
+      }
+    ],
+    "otherUpdates": [
+      {
+        "title": "Next Gameweek",
+        "content": "<p>The deadline for locking in teams, transfers and chips for GW13 is <b>Tuesday 1st December</b> at <b>6:30pm</b>.</p>",
+        "currentOnly": true
+      }
+    ],
+    "league": [
+      {
+        "rank": 1,
+        "team": "DuncanDisorder",
+        "manager": "Liam Duncan",
+        "gw": 62,
+        "total": 786
+      },
+      {
+        "rank": 2,
+        "team": "MattyCashInTheAttic",
+        "manager": "Dave Perry",
+        "gw": 69,
+        "total": 776
+      },
+      {
+        "rank": 3,
+        "team": "Mcginning to believe",
+        "manager": "Gareth Taylor",
+        "gw": 42,
+        "total": 770
+      },
+      {
+        "rank": 4,
+        "team": "Gayfield of Dreams",
+        "manager": "Simon Lavery",
+        "gw": 67,
+        "total": 722
+      },
+      {
+        "rank": 5,
+        "team": "Krusty's Blue Moon",
+        "manager": "Kirsty Dixon Bowers",
+        "gw": 60,
+        "total": 720
+      },
+      {
+        "rank": 6,
+        "team": "Dragospear's XI",
+        "manager": "Areeb Dar",
+        "gw": 41,
+        "total": 699
+      },
+      {
+        "rank": 7,
+        "team": "Yorkshire Lass FC",
+        "manager": "Claire Perry",
+        "gw": 60,
+        "total": 697
+      },
+      {
+        "rank": 8,
+        "team": "Ctrl Alt Defeat",
+        "manager": "Stuart Jackson",
+        "gw": 46,
+        "total": 695
+      },
+      {
+        "rank": 9,
+        "team": "Livesdownthelaine",
+        "manager": "Elaine Redfern",
+        "gw": 58,
+        "total": 690
+      },
+      {
+        "rank": 10,
+        "team": "Not too shabbyAlonso",
+        "manager": "Tom Wyer",
+        "gw": 46,
+        "total": 673
+      },
+      {
+        "rank": 11,
+        "team": "Brian the lion",
+        "manager": "Brian Perry",
+        "gw": 53,
+        "total": 671
+      },
+      {
+        "rank": 12,
+        "team": "No T No Shade",
+        "manager": "Jade Dixon Bowers",
+        "gw": 54,
+        "total": 667
+      },
+      {
+        "rank": 13,
+        "team": "Richmond FC",
+        "manager": "Matthew Doyle",
+        "gw": 40,
+        "total": 635
+      },
+      {
+        "rank": 14,
+        "team": "Redder's Rejects",
+        "manager": "David Redfern",
+        "gw": 40,
+        "total": 628
+      },
+      {
+        "rank": 15,
+        "team": "Delap of the Gods",
+        "manager": "Sandeep Dhillon",
+        "gw": 34,
+        "total": 625
+      },
+      {
+        "rank": 16,
+        "team": "Wards Wanderers",
+        "manager": "Scott Ward",
+        "gw": 47,
+        "total": 624
+      },
+      {
+        "rank": 17,
+        "team": "Mcginniesta",
+        "manager": "Josh Swain",
+        "gw": 55,
+        "total": 620
+      },
+      {
+        "rank": 18,
+        "team": "Kinder Mbeumo",
+        "manager": "Alex Burney",
+        "gw": 41,
+        "total": 608
+      },
+      {
+        "rank": 19,
+        "team": "Sharonaldo",
+        "manager": "Sharon Perry",
+        "gw": 52,
+        "total": 602
+      },
+      {
+        "rank": 20,
+        "team": "Try Hard FC",
+        "manager": "Matthew Ashley",
+        "gw": 28,
+        "total": 537
+      },
+      {
+        "rank": 21,
+        "team": "79th time lucky",
+        "manager": "Joseph Temple",
+        "gw": 45,
+        "total": 505
+      },
+      {
+        "rank": 22,
+        "team": "Kp nuts",
+        "manager": "Katie Perry",
+        "gw": 36,
+        "total": 494
+      }
+    ]
+  },
+  {
     "gameweek": 2,
     "overview": "<p>Things are getting interesting! <b>Mcginning to believe</b> remains top of the pile, but the gap is closing, with <b>DuncanDisorder</b> putting in the highest score of the week with an impressive <b>116 points</b> to climb from 7th to 2nd. <b>MattyCashInTheAttic</b> also moved up to 3rd, while <b>Livesdownthelaine</b> jumped into 4th. There was a tougher week for <b>Redder's Rejects</b>, dropping from 2nd to 11th after managing just 70 points. At the other end, <b>Dragospear’s XI</b> made the biggest move upwards, climbing a massive ten places to 12th, while a very poor week for <b>Mcginniesta</b> sees them rooted to the bottom on 80 points. With just 33 points separating 2nd to 10th, things are already looking very tight behind the leader.</p><p>The Premier League certainly served up another entertaining weekend. <b>Haaland finally exploded into life with two goals</b> as Man City thrashed Crystal Palace 4-1, while <b>Bruno Fernandes went from blanking in GW1 to scoring a hat-trick</b> in Man United's 5-2 comeback against Ipswich - a pretty good reminder of why selling either of them after one blank might be a bit premature! Chelsea continued their perfect start with a crazy <b>4-3 win over Brighton</b>, while Arsenal made it two wins from two with a 1-0 victory at Villa. Meanwhile, Spurs are already bottom after another defeat, this time 2-0 to Newcastle.</p><p><b>Two weeks down, and already plenty of twists and turns - both on the pitch and in our league.</b></p>",
     "totw": [
