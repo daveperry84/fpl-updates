@@ -1640,6 +1640,213 @@ export const allGWData: GameWeek[] = [
     ]
   },
   {
+    gameweek: 17,
+    overview: "<p><b>GW17 has produced a dead heat at the top</b> - and a change of order in the chasing pack! <b>Mcginning to believe</b> stays in first place after scoring 73, taking their total to 1,095. However, <b>MattyCashInTheAttic</b> has climbed from 3rd to 2nd with an excellent 88-point return, drawing level with the leader on <b>1,095 points</b>! <b>DuncanDisorder</b> drops from 2nd to 3rd after scoring 62, now 12 points behind the leading pair. Positions 4th to 13th are unchanged, so the biggest movement came further down the table. <b>Wards Wanderers</b> and <b>Sharonaldo</b> each climb one place to 14th and 15th respectively, while <b>Delap of the Gods</b> and <b>Kinder Mbeumo</b> also move up one spot to 17th and 18th. On the other hand, <b>Mcginniesta</b> slips two places from 14th to 16th, and <b>Redder's Rejects</b> drops two from 17th to 19th. The bottom three remain exactly where they were. With the top two level on points, we have a proper photo finish developing at the summit!</p><p><b>GW17 was a relatively low-scoring Premier League round, with 18 goals across the ten matches.</b> The standout FPL performance came from <b>João Pedro</b>, who marked his return to the Chelsea starting line-up with a hat-trick in their <b>3-1 win at Coventry</b>, earning 17 points. Brighton were also in fine form, thrashing Fulham <b>4-0</b>, while Manchester City came from behind to beat Newcastle 2-1. Aston Villa beat Leeds 2-0, and Sunderland claimed a 2-0 away win at Everton. There was a welcome result for Manchester United too, as they beat Nottingham Forest 2-0 to record their first clean sheet of the season and climb out of the relegation zone. Arsenal, meanwhile, were held to a 1-1 draw at Crystal Palace, dropping two points in the title race. Liverpool also had to settle for a point after a 1-1 draw at Hull, while Spurs edged Bournemouth 1-0 and Ipswich and Brentford played out a goalless draw. With João Pedro delivering a huge haul and Brighton's defence keeping things tight, there were some big opportunities for FPL managers this week!</p>",
+    totw: [
+      {
+        teamId: 1,
+        team: "MattyCashInTheAttic",
+        manager: "Dave Perry"
+      }
+    ],
+    sacked: [
+      {
+        teamId: 22,
+        team: "Try Hard FC",
+        manager: "Matthew Ashley"
+      }
+    ],
+    otherUpdates: [
+      {
+        title: "Happy New Year",
+        content: "<p>This will probably be the last update of 2026, so I wish you all a Happy New Year and all the best for 2027. And remember, with the new year comes new opportunities for your team as the game chips will be reset after GW19 - so be sure to use any of your remaining chips before the end of GW19.</p>"
+      },
+      {
+        title: "Next Gameweek",
+        content: "<p>The deadline for locking in teams, transfers and chips for GW18 is <b>Tuesday 29th December</b> at <b>6pm</b>.</p>",
+        currentOnly: true
+      }
+    ],
+    league: [
+      {
+        rank: 1,
+        teamId: 3,
+        team: "Mcginning to believe",
+        manager: "Gareth Taylor",
+        gw: 73,
+        total: 1095
+      },
+      {
+        rank: 2,
+        teamId: 1,
+        team: "MattyCashInTheAttic",
+        manager: "Dave Perry",
+        gw: 88,
+        total: 1095
+      },
+      {
+        rank: 3,
+        teamId: 12,
+        team: "DuncanDisorder",
+        manager: "Liam Duncan",
+        gw: 62,
+        total: 1083
+      },
+      {
+        rank: 4,
+        teamId: 10,
+        team: "Dragospear's XI",
+        manager: "Areeb Dar",
+        gw: 71,
+        total: 1054
+      },
+      {
+        rank: 5,
+        teamId: 20,
+        team: "Krusty's Blue Moon",
+        manager: "Kirsty Dixon Bowers",
+        gw: 74,
+        total: 1053
+      },
+      {
+        rank: 6,
+        teamId: 7,
+        team: "Gayfield of Dreams",
+        manager: "Simon Lavery",
+        gw: 68,
+        total: 1026
+      },
+      {
+        rank: 7,
+        teamId: 6,
+        team: "Livesdownthelaine",
+        manager: "Elaine Redfern",
+        gw: 61,
+        total: 1018
+      },
+      {
+        rank: 8,
+        teamId: 4,
+        team: "Ctrl Alt Defeat",
+        manager: "Stuart Jackson",
+        gw: 55,
+        total: 1006
+      },
+      {
+        rank: 9,
+        teamId: 2,
+        team: "Yorkshire Lass FC",
+        manager: "Claire Perry",
+        gw: 59,
+        total: 987
+      },
+      {
+        rank: 10,
+        teamId: 16,
+        team: "No T No Shade",
+        manager: "Jade Dixon Bowers",
+        gw: 69,
+        total: 983
+      },
+      {
+        rank: 11,
+        teamId: 5,
+        team: "Brian the lion",
+        manager: "Brian Perry",
+        gw: 54,
+        total: 954
+      },
+      {
+        rank: 12,
+        teamId: 11,
+        team: "Richmond FC",
+        manager: "Matthew Doyle",
+        gw: 55,
+        total: 950
+      },
+      {
+        rank: 13,
+        teamId: 13,
+        team: "Not too shabbyAlonso",
+        manager: "Tom Wyer",
+        gw: 61,
+        total: 946
+      },
+      {
+        rank: 14,
+        teamId: 17,
+        team: "Wards Wanderers",
+        manager: "Scott Ward",
+        gw: 60,
+        total: 926
+      },
+      {
+        rank: 15,
+        teamId: 14,
+        team: "Sharonaldo",
+        manager: "Sharon Perry",
+        gw: 76,
+        total: 924
+      },
+      {
+        rank: 16,
+        teamId: 21,
+        team: "Mcginniesta",
+        manager: "Josh Swain",
+        gw: 54,
+        total: 923
+      },
+      {
+        rank: 17,
+        teamId: 8,
+        team: "Delap of the Gods",
+        manager: "Sandeep Dhillon",
+        gw: 70,
+        total: 901
+      },
+      {
+        rank: 18,
+        teamId: 15,
+        team: "Kinder Mbeumo",
+        manager: "Alex Burney",
+        gw: 67,
+        total: 893
+      },
+      {
+        rank: 19,
+        teamId: 9,
+        team: "Redder's Rejects",
+        manager: "David Redfern",
+        gw: 48,
+        total: 888
+      },
+      {
+        rank: 20,
+        teamId: 22,
+        team: "Try Hard FC",
+        manager: "Matthew Ashley",
+        gw: 36,
+        total: 760
+      },
+      {
+        rank: 21,
+        teamId: 19,
+        team: "79th time lucky",
+        manager: "Joseph Temple",
+        gw: 49,
+        total: 749
+      },
+      {
+        rank: 22,
+        teamId: 18,
+        team: "Kp nuts",
+        manager: "Katie Perry",
+        gw: 39,
+        total: 705
+      }
+    ]
+  },
+  {
     gameweek: 2,
     overview: "<p>Things are getting interesting! <b>Mcginning to believe</b> remains top of the pile, but the gap is closing, with <b>DuncanDisorder</b> putting in the highest score of the week with an impressive <b>116 points</b> to climb from 7th to 2nd. <b>MattyCashInTheAttic</b> also moved up to 3rd, while <b>Livesdownthelaine</b> jumped into 4th. There was a tougher week for <b>Redder's Rejects</b>, dropping from 2nd to 11th after managing just 70 points. At the other end, <b>Dragospear’s XI</b> made the biggest move upwards, climbing a massive ten places to 12th, while a very poor week for <b>Mcginniesta</b> sees them rooted to the bottom on 80 points. With just 33 points separating 2nd to 10th, things are already looking very tight behind the leader.</p><p>The Premier League certainly served up another entertaining weekend. <b>Haaland finally exploded into life with two goals</b> as Man City thrashed Crystal Palace 4-1, while <b>Bruno Fernandes went from blanking in GW1 to scoring a hat-trick</b> in Man United's 5-2 comeback against Ipswich - a pretty good reminder of why selling either of them after one blank might be a bit premature! Chelsea continued their perfect start with a crazy <b>4-3 win over Brighton</b>, while Arsenal made it two wins from two with a 1-0 victory at Villa. Meanwhile, Spurs are already bottom after another defeat, this time 2-0 to Newcastle.</p><p><b>Two weeks down, and already plenty of twists and turns - both on the pitch and in our league.</b></p>",
     totw: [
